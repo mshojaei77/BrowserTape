@@ -24,4 +24,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [evaluati
 
 ## History and licensing
 
-Formerly Awesome-Prompts. The previous README is preserved in [legacy documentation](legacy/README.md). Existing material retains its original rights; see [LICENSE](LICENSE) for the scope of the new project license.
+Formerly Awesome-Prompts. The previous README is preserved in [legacy documentation](legacy/README.md). Licensed under the [MIT License](LICENSE). Third-party material remains subject to its respective rights and licenses.
